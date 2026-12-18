@@ -1,25 +1,27 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Duy Luong (lmduy2612) | Agentic Workflow Architect &amp; AI Coding Commander</title>
-  <meta name="description" content="Personal Portfolio of Duy Luong (lmduy2612) — Agentic Workflow Architect &amp; Multi-Agent Coding Orchestrator commanding autonomous AI coding squads, 5-Layer Quality Gates, and live production ecosystems." />
+  <title>Duy Luong (@lmduy2612) — Senior Software Engineer · AI-Native Systems</title>
+  <meta name="description" content="Duy Luong (@lmduy2612) — Senior Software Engineer building production Hybrid RAG engines, streaming LLM pipelines, and distributed backends." />
   <link rel="canonical" href="https://lmduy2612.github.io/" />
 
-  <!-- Open Graph / Facebook -->
+  <meta name="color-scheme" content="light dark" />
+  <script>
+    try {
+      var savedScheme = localStorage.getItem("color-scheme");
+      if (savedScheme === "light" || savedScheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch (e) {}
+  </script>
+
+  <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://lmduy2612.github.io/" />
-  <meta property="og:title" content="Duy Luong (lmduy2612) | Agentic Workflow Architect &amp; AI Coding Commander" />
-  <meta property="og:description" content="Architecting Zero-Execution Multi-Agent Coding Squads, Deterministic Guardrails, and Automated E2E Quality Gates to ship production software ecosystems at scale." />
-  <meta property="og:image" content="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lmduy2612&amp;theme=tokyonight" />
-
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:url" content="https://lmduy2612.github.io/" />
-  <meta name="twitter:title" content="Duy Luong (lmduy2612) | Agentic Workflow Architect &amp; AI Coding Commander" />
-  <meta name="twitter:description" content="Architecting Zero-Execution Multi-Agent Coding Squads, Deterministic Guardrails, and Automated E2E Quality Gates to ship production software ecosystems at scale." />
-  <meta name="twitter:image" content="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lmduy2612&amp;theme=tokyonight" />
+  <meta property="og:title" content="Duy Luong (@lmduy2612) — Senior Software Engineer · AI-Native Systems" />
+  <meta property="og:description" content="Production Hybrid RAG engines, multiplexed SSE LLM pipelines, and resilient distributed backends." />
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -29,674 +31,354 @@
     "name": "Duy Luong",
     "alternateName": "lmduy2612",
     "url": "https://lmduy2612.github.io/",
-    "jobTitle": "Agentic Workflow Architect & Multi-Agent Coding Orchestrator",
+    "email": "mailto:lmduy2612@gmail.com",
+    "jobTitle": "Senior Software Engineer — AI-Native Systems",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "VN"
+    },
     "sameAs": [
       "https://github.com/lmduy2612",
       "https://jobnexus.io.vn",
       "https://hiredemand.io.vn"
     ],
     "knowsAbout": [
-      "Agentic Software Engineering",
-      "Multi-Agent Orchestration",
-      "Automated Quality Gates",
-      "Playwright E2E Verification",
-      "Distributed Systems Architecture"
+      "Hybrid RAG",
+      "LLM Engineering",
+      "Distributed Systems",
+      "TypeScript",
+      "Python",
+      "PostgreSQL",
+      "Qdrant"
     ]
   }
   </script>
 
-  <!-- Favicon -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%234F46E5'/><text x='16' y='21' text-anchor='middle' font-family='system-ui,sans-serif' font-size='14' font-weight='700' fill='white'>DL</text></svg>" />
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-            mono: ['"Fira Code"', 'monospace'],
-          },
-          colors: {
-            space: {
-              950: '#070A11',
-              900: '#0B0F19',
-              850: '#111827',
-              800: '#1F2937',
-              700: '#374151'
-            },
-            brand: {
-              indigo: '#6366F1',
-              cyan: '#06B6D4',
-              emerald: '#10B981',
-              violet: '#8B5CF6',
-              amber: '#F59E0B'
-            }
-          },
-          animation: {
-            'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-            'float': 'float 6s ease-in-out infinite',
-            'glow': 'glow 3s ease-in-out infinite alternate',
-          },
-          keyframes: {
-            float: {
-              '0%, 100%': { transform: 'translateY(0px)' },
-              '50%': { transform: 'translateY(-10px)' },
-            },
-            glow: {
-              '0%': { boxShadow: '0 0 15px rgba(99, 102, 241, 0.3)' },
-              '100%': { boxShadow: '0 0 35px rgba(6, 182, 212, 0.6)' },
-            }
-          }
-        }
-      }
-    }
-  </script>
-
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-
-  <!-- Custom CSS -->
   <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
 </head>
-<body class="bg-space-900 text-slate-100 font-sans antialiased overflow-x-hidden selection:bg-brand-indigo/30 selection:text-brand-cyan">
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skip">Skip to main content</a>
 
-  <!-- Neural Mesh Canvas Background -->
-  <canvas id="neural-canvas" class="fixed inset-0 pointer-events-none z-0 opacity-40"></canvas>
-
-  <!-- Top Ambient Glow -->
-  <div class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-gradient-to-b from-brand-indigo/15 via-brand-cyan/5 to-transparent blur-3xl pointer-events-none z-0"></div>
-
-  <!-- Main Navigation Bar -->
-  <header class="fixed top-0 left-0 right-0 z-50 backdrop-blur-xl bg-space-950/70 border-b border-slate-800/80 transition-all duration-300">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      
-      <!-- Brand Logo -->
-      <a href="#hero" class="flex items-center gap-3 group shrink-0">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-indigo to-brand-cyan p-[1px] shadow-lg shadow-brand-indigo/20 group-hover:shadow-brand-cyan/40 transition-all duration-300">
-          <div class="w-full h-full bg-space-900 rounded-xl flex items-center justify-center">
-            <span class="text-brand-cyan font-mono font-bold text-lg">⚡</span>
-          </div>
-        </div>
-        <div>
-          <div class="font-bold text-base tracking-tight flex items-center gap-2">
-            <span>Duy Luong</span>
-            <span class="text-xs font-mono px-2 py-0.5 rounded-full bg-brand-indigo/20 text-brand-indigo border border-brand-indigo/30">lmduy2612</span>
-          </div>
-          <div class="text-[11px] text-slate-400 font-mono tracking-wider">AGENTIC FLOW ARCHITECT</div>
-        </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="top">
+        <span class="brand-name">Duy Luong</span>
+        <span class="brand-handle">@lmduy2612</span>
       </a>
 
-      <!-- Desktop Nav Items -->
-      <nav class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium text-slate-300">
-        <a href="#systems" class="hover:text-brand-cyan transition-colors whitespace-nowrap">Workflows</a>
-        <a href="#terminal" class="hover:text-brand-cyan transition-colors flex items-center gap-1.5 whitespace-nowrap">
-          <i data-lucide="terminal" class="w-4 h-4 text-brand-indigo"></i>
-          <span>Playground</span>
-        </a>
-        <a href="#projects" class="hover:text-brand-cyan transition-colors whitespace-nowrap">Projects</a>
-        <a href="#tech-stack" class="hover:text-brand-cyan transition-colors whitespace-nowrap">Tech Matrix</a>
-        <a href="#credibility" class="hover:text-brand-cyan transition-colors whitespace-nowrap">Credibility</a>
+      <nav aria-label="Primary" class="site-nav">
+        <ul class="nav-list">
+          <li><a href="#systems" data-i18n="nav_systems">Systems</a></li>
+          <li><a href="#architecture" data-i18n="nav_architecture">Architecture</a></li>
+          <li><a href="#stack" data-i18n="nav_stack">Stack</a></li>
+          <li><a href="#open-source" data-i18n="nav_oss">Open Source</a></li>
+        </ul>
       </nav>
 
-      <!-- Right CTAs -->
-      <div class="flex items-center gap-3 shrink-0">
-        <!-- Live Status Pill -->
-        <div class="hidden xl:flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-950/40 border border-emerald-500/30 text-emerald-400 text-xs font-medium whitespace-nowrap">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-          <span>Open for High-Impact Projects</span>
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language switcher" data-i18n-aria="lang_switcher_label">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="vi" aria-pressed="false">VI</button>
         </div>
 
-        <a href="https://github.com/lmduy2612" target="_blank" rel="noopener noreferrer" 
-           class="flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700 text-sm font-medium transition-all duration-200 hover:border-slate-500 shadow-sm">
-          <i data-lucide="github" class="w-4 h-4"></i>
-          <span>GitHub</span>
-        </a>
-
-        <a href="#contact" 
-           class="flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-brand-indigo to-indigo-600 hover:from-indigo-500 hover:to-indigo-600 text-white text-sm font-semibold shadow-lg shadow-brand-indigo/25 hover:shadow-brand-indigo/40 transition-all duration-200">
-          <i data-lucide="send" class="w-4 h-4"></i>
-          <span>Connect</span>
-        </a>
+        <button type="button" id="theme-toggle" class="icon-btn">
+          <svg class="icon-moon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg class="icon-sun" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+          <span class="visually-hidden theme-label-to-dark" data-i18n="theme_to_dark">Switch to dark theme</span>
+          <span class="visually-hidden theme-label-to-light" data-i18n="theme_to_light">Switch to light theme</span>
+        </button>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section id="hero" class="relative pt-36 pb-20 md:pt-44 md:pb-32 z-10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="max-w-4xl">
-        <!-- Specialty Badge -->
-        <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-slate-800/60 border border-brand-indigo/30 backdrop-blur-md mb-8">
-          <span class="w-2 h-2 rounded-full bg-brand-cyan animate-pulse"></span>
-          <span class="text-xs font-mono font-medium text-slate-300">
-            AGENTIC WORKFLOW ARCHITECT • MULTI-AGENT SQUAD COMMANDER • ZERO-EXECUTION CTO
-          </span>
-        </div>
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <h1 id="main-content" tabindex="-1" data-i18n="hero_title">Senior Software Engineer building AI-Native systems.</h1>
+      <p class="hero-lead" data-i18n="hero_lead">I design production Hybrid RAG engines, streaming LLM pipelines, and resilient distributed backends from Vietnam.</p>
 
-        <!-- Main Headline -->
-        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.1] mb-6">
-          Commanding <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-indigo via-brand-cyan to-indigo-300">Autonomous AI Coding Fleets</span> to Ship Production Systems.
-        </h1>
-
-        <!-- Dynamic Typing Subtitle -->
-        <div class="h-10 text-lg sm:text-2xl font-mono text-brand-cyan font-semibold flex items-center gap-2 mb-8">
-          <span>&gt;</span>
-          <span id="typed-roles" class="text-slate-200">Multi-Agent Squad Orchestration</span>
-          <span class="cursor-blink text-brand-cyan">_</span>
-        </div>
-
-        <!-- Bio Paragraph -->
-        <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-10 max-w-3xl">
-          Hi, I'm <b>Duy Luong (<a href="https://github.com/lmduy2612" class="text-brand-cyan hover:underline">@lmduy2612</a>)</b>. Instead of writing boilerplate line-by-line, I engineer <b>Agentic Software Delivery Flows</b>—designing hierarchical <b>Multi-Agent Coding Squads</b>, deterministic context rules (<code>AGENTS.md</code> / <code>SKILL.md</code>), and automated <b>5-Layer E2E Quality Gates</b>. By orchestrating parallel AI coding agents across isolated workspaces, I direct autonomous teams from system architecture to zero-downtime production deployment.
-        </p>
-
-        <!-- CTA Action Buttons -->
-        <div class="flex flex-wrap items-center gap-4 mb-16">
-          <a href="#terminal" class="flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-gradient-to-r from-brand-indigo to-indigo-600 hover:from-indigo-500 hover:to-indigo-600 text-white font-semibold shadow-xl shadow-brand-indigo/30 hover:shadow-brand-indigo/50 transition-all duration-200 group">
-            <i data-lucide="terminal" class="w-5 h-5 text-brand-cyan group-hover:scale-110 transition-transform"></i>
-            <span>Interactive Agent Playground</span>
-          </a>
-
-          <a href="#projects" class="flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-space-850/80 hover:bg-space-800 border border-slate-700/80 hover:border-slate-500 text-slate-200 font-semibold transition-all duration-200">
-            <i data-lucide="layers" class="w-5 h-5 text-slate-400"></i>
-            <span>Explore Agent-Built Ecosystems</span>
-          </a>
-
-          <a href="https://jobnexus.io.vn" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-space-850/80 hover:bg-space-800 border border-emerald-500/40 hover:border-emerald-400 text-emerald-300 font-semibold transition-all duration-200">
-            <i data-lucide="globe" class="w-5 h-5 text-emerald-400"></i>
-            <span>Live Flagship: JobNexus.io.vn ↗</span>
-          </a>
-        </div>
-
-        <!-- Metrics Grid -->
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-8 border-t border-slate-800/80">
-          <div class="glass-card p-4 rounded-2xl">
-            <div class="text-3xl font-mono font-bold text-transparent bg-clip-text bg-gradient-to-r from-brand-cyan to-brand-indigo">330+ PRs</div>
-            <div class="text-xs text-slate-400 font-medium mt-1">Shipped via Autonomous Agent Flows</div>
-          </div>
-
-          <div class="glass-card p-4 rounded-2xl">
-            <div class="text-3xl font-mono font-bold text-transparent bg-clip-text bg-gradient-to-r from-brand-indigo to-indigo-300">14+ Agents</div>
-            <div class="text-xs text-slate-400 font-medium mt-1">Specialized Subagent Squads</div>
-          </div>
-
-          <div class="glass-card p-4 rounded-2xl">
-            <div class="text-3xl font-mono font-bold text-transparent bg-clip-text bg-gradient-to-r from-brand-emerald to-emerald-300">3 Platforms</div>
-            <div class="text-xs text-slate-400 font-medium mt-1">Live Production Ecosystems</div>
-          </div>
-
-          <div class="glass-card p-4 rounded-2xl">
-            <div class="text-3xl font-mono font-bold text-transparent bg-clip-text bg-gradient-to-r from-brand-cyan to-indigo-400">5-Layer Gate</div>
-            <div class="text-xs text-slate-400 font-medium mt-1">Zero-Mock &amp; Pre-PR E2E Verified</div>
-          </div>
-        </div>
-
+      <div class="hero-actions">
+        <a href="#systems" class="btn-primary" data-i18n="hero_cta">Explore Systems</a>
+        <a href="https://github.com/lmduy2612" target="_blank" rel="noopener noreferrer" class="btn-link">
+          <span data-i18n="hero_github">GitHub Profile</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+        <a href="#contact" class="btn-link" data-i18n="hero_contact">Contact</a>
       </div>
 
-    </div>
-  </section>
+      <dl class="metrics-strip">
+        <div class="metric-item">
+          <dt data-i18n="metric_1_label">GitHub Engineering</dt>
+          <dd class="tabular">2017–2026</dd>
+        </div>
+        <div class="metric-item">
+          <dt data-i18n="metric_2_label">Live Indexed Records</dt>
+          <dd class="tabular">25,000+</dd>
+        </div>
+        <div class="metric-item">
+          <dt data-i18n="metric_3_label">Hybrid RAG Retrieval</dt>
+          <dd class="tabular">768d + BM25</dd>
+        </div>
+        <div class="metric-item">
+          <dt data-i18n="metric_4_label">Merged OSS PRs</dt>
+          <dd class="tabular">50+</dd>
+        </div>
+      </dl>
+    </section>
 
-  <!-- Core Architectural Specialties -->
-  <section id="systems" class="py-24 relative z-10 border-t border-slate-800/60 bg-space-950/40">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="text-center max-w-3xl mx-auto mb-16">
-        <h2 class="text-xs font-mono uppercase tracking-widest text-brand-cyan font-bold mb-3">Agentic Engineering Methodology</h2>
-        <p class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">How I Direct AI Agents to Build Production Software</p>
-        <p class="text-slate-400 text-base mt-4">Replacing ad-hoc prompting with deterministic squad hierarchies, strict architectural contracts, and automated verification gates.</p>
+    <!-- Production Systems -->
+    <section id="systems" class="section">
+      <div class="section-head">
+        <h2 data-i18n="systems_title">Production Systems</h2>
+        <p class="section-desc" data-i18n="systems_desc">Live AI-Native platforms and backend infrastructure engineered for reliability and throughput.</p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        
-        <!-- Card 1 -->
-        <div class="glass-card p-8 rounded-3xl relative overflow-hidden group hover:border-brand-indigo/50 transition-all duration-300">
-          <div class="w-12 h-12 rounded-2xl bg-brand-indigo/20 border border-brand-indigo/40 flex items-center justify-center text-brand-indigo mb-6 group-hover:scale-110 transition-transform">
-            <i data-lucide="network" class="w-6 h-6"></i>
-          </div>
-          <h3 class="text-xl font-bold text-white mb-3">Hierarchical Squad Orchestration (Zero-Execution)</h3>
-          <p class="text-slate-300 text-sm leading-relaxed mb-6">
-            Architecting specialized multi-agent squads where a <b>Main Control CTO Agent</b> decomposes Epics and delegates strictly scoped tasks to domain subagents (<code>Backend</code>, <code>Frontend</code>, <code>Admin</code>, <code>Harvester</code>, <code>AI Refinery</code>) operating in isolated Git worktrees.
-          </p>
-          <div class="flex flex-wrap gap-2 text-xs font-mono">
-            <span class="badge">Zero-Execution CTO</span>
-            <span class="badge">14+ Domain Subagents</span>
-            <span class="badge">Isolated Worktrees</span>
-            <span class="badge">Parallel Dispatch</span>
-          </div>
-        </div>
-
-        <!-- Card 2 -->
-        <div class="glass-card p-8 rounded-3xl relative overflow-hidden group hover:border-brand-cyan/50 transition-all duration-300">
-          <div class="w-12 h-12 rounded-2xl bg-brand-cyan/20 border border-brand-cyan/40 flex items-center justify-center text-brand-cyan mb-6 group-hover:scale-110 transition-transform">
-            <i data-lucide="file-code-2" class="w-6 h-6"></i>
-          </div>
-          <h3 class="text-xl font-bold text-white mb-3">Context Engineering, Rules &amp; Reusable Skills</h3>
-          <p class="text-slate-300 text-sm leading-relaxed mb-6">
-            Eliminating LLM drift by codifying system-wide governance into <code>AGENTS.md</code>, global orchestration rules, and modular <code>SKILL.md</code> playbooks. Every coding agent inherits exact architectural contracts, database schemas, and design tokens on startup.
-          </p>
-          <div class="flex flex-wrap gap-2 text-xs font-mono">
-            <span class="badge">AGENTS.md Governance</span>
-            <span class="badge">Modular SKILL.md</span>
-            <span class="badge">Zero-Mock Policy</span>
-            <span class="badge">Design Token Contracts</span>
-          </div>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="glass-card p-8 rounded-3xl relative overflow-hidden group hover:border-brand-emerald/50 transition-all duration-300">
-          <div class="w-12 h-12 rounded-2xl bg-brand-emerald/20 border border-brand-emerald/40 flex items-center justify-center text-brand-emerald mb-6 group-hover:scale-110 transition-transform">
-            <i data-lucide="shield-check" class="w-6 h-6"></i>
-          </div>
-          <h3 class="text-xl font-bold text-white mb-3">5-Layer Adaptive Quality &amp; Pre-PR E2E Gate</h3>
-          <p class="text-slate-300 text-sm leading-relaxed mb-6">
-            AI agents never merge unchecked code. Every PR must pass an automated 5-layer barrier: Static Type/ESLint checks, Zero-Mock &amp; Design Linters, an independent AI Security &amp; Code Review audit, and full Playwright E2E verification across 3 viewports against isolated staging databases.
-          </p>
-          <div class="flex flex-wrap gap-2 text-xs font-mono">
-            <span class="badge">5-Layer Quality Gate</span>
-            <span class="badge">AI Security &amp; Code Review</span>
-            <span class="badge">Playwright E2E Matrix</span>
-            <span class="badge">Isolated Staging DB</span>
-          </div>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="glass-card p-8 rounded-3xl relative overflow-hidden group hover:border-brand-violet/50 transition-all duration-300">
-          <div class="w-12 h-12 rounded-2xl bg-brand-violet/20 border border-brand-violet/40 flex items-center justify-center text-brand-violet mb-6 group-hover:scale-110 transition-transform">
-            <i data-lucide="cpu" class="w-6 h-6"></i>
-          </div>
-          <h3 class="text-xl font-bold text-white mb-3">Parallel Agent Fleet &amp; Multi-LLM Routing</h3>
-          <p class="text-slate-300 text-sm leading-relaxed mb-6">
-            Orchestrating parallel autonomous coding sessions across multiple products simultaneously, backed by a resilient multi-provider LLM routing gateway with smart rate-pacing, automatic model fallback, and high-speed semantic vector indexing.
-          </p>
-          <div class="flex flex-wrap gap-2 text-xs font-mono">
-            <span class="badge">Parallel Agent Fleet</span>
-            <span class="badge">Multi-LLM Failover</span>
-            <span class="badge">Semantic Vector RAG</span>
-            <span class="badge">Blue-Green CI/CD</span>
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Interactive Terminal Playground Simulator -->
-  <section id="terminal" class="py-24 relative z-10 border-t border-slate-800/60">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="text-center max-w-2xl mx-auto mb-10">
-        <h2 class="text-xs font-mono uppercase tracking-widest text-brand-indigo font-bold mb-2">Interactive Orchestration Console</h2>
-        <p class="text-3xl font-extrabold text-white tracking-tight">Agent Fleet Command Center</p>
-        <p class="text-slate-400 text-sm mt-2">Test drive the orchestration console or click the chips below to inspect my multi-agent squad workflows and quality gates.</p>
-      </div>
-
-      <!-- Quick Command Chips -->
-      <div class="flex flex-wrap items-center justify-center gap-2 mb-6 text-xs font-mono">
-        <span class="text-slate-500 mr-1">Run Flow:</span>
-        <button onclick="runCommand('squads')" class="chip">squads</button>
-        <button onclick="runCommand('gate-demo')" class="chip">gate-demo</button>
-        <button onclick="runCommand('platforms')" class="chip">platforms</button>
-        <button onclick="runCommand('bounty')" class="chip">bounty</button>
-        <button onclick="runCommand('stack')" class="chip">stack</button>
-        <button onclick="runCommand('contact')" class="chip">contact</button>
-        <button onclick="runCommand('clear')" class="chip bg-red-950/40 text-red-400 border-red-800/40 hover:bg-red-900/50">clear</button>
-      </div>
-
-      <!-- Terminal Window -->
-      <div class="rounded-2xl border border-slate-700/80 bg-[#0c101a] shadow-2xl overflow-hidden font-mono text-sm">
-        
-        <!-- Terminal Header Bar -->
-        <div class="px-4 py-3 bg-slate-900/90 border-b border-slate-800 flex items-center justify-between">
-          <div class="flex items-center gap-2">
-            <span class="w-3 h-3 rounded-full bg-red-500/80 inline-block"></span>
-            <span class="w-3 h-3 rounded-full bg-amber-500/80 inline-block"></span>
-            <span class="w-3 h-3 rounded-full bg-emerald-500/80 inline-block"></span>
-            <span class="text-xs text-slate-400 ml-2 font-mono">lmduy2612@agent-orchestrator: ~/main-control</span>
-          </div>
-          <span class="text-[11px] text-slate-500">zsh • Multi-Agent CLI</span>
-        </div>
-
-        <!-- Terminal Body -->
-        <div id="terminal-screen" class="p-5 h-96 overflow-y-auto space-y-2 text-slate-200 select-text leading-relaxed">
-          <div class="text-slate-400">Welcome to Duy Luong's Agentic Orchestration Console [v3.2]</div>
-          <div class="text-slate-400">Type <span class="text-brand-cyan">help</span> or click any command chip above (<span class="text-brand-indigo">squads</span>, <span class="text-brand-indigo">gate-demo</span>, <span class="text-brand-indigo">platforms</span>, <span class="text-brand-indigo">bounty</span>).</div>
-          <div class="text-brand-indigo">----------------------------------------------------------------------</div>
-        </div>
-
-        <!-- Terminal Input Line -->
-        <div class="px-5 py-3 bg-slate-950 border-t border-slate-800/80 flex items-center gap-2">
-          <span class="text-brand-cyan font-bold">➜</span>
-          <span class="text-brand-indigo font-bold">~/main-control</span>
-          <span class="text-slate-400">$</span>
-          <input id="terminal-input" type="text" placeholder="Type a command (help, squads, gate-demo, platforms, bounty, stack, contact)..." 
-                 class="flex-1 bg-transparent border-none outline-none text-slate-100 placeholder-slate-600 font-mono text-sm focus:ring-0" 
-                 autocomplete="off" spellcheck="false" />
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Featured Projects Showcase -->
-  <section id="projects" class="py-24 relative z-10 border-t border-slate-800/60 bg-space-950/40">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="text-center max-w-3xl mx-auto mb-16">
-        <h2 class="text-xs font-mono uppercase tracking-widest text-brand-emerald font-bold mb-3">Production Proof-of-Work</h2>
-        <p class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Live Ecosystems Built via Agent Orchestration</p>
-        <p class="text-slate-400 text-base mt-4">Full-scale platforms and open-source deliveries architected, coded, tested, and operated through specialized AI agent squads (commercial repositories are private).</p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        
-        <!-- Project 1: JobNexus AI -->
-        <div class="glass-card rounded-3xl p-8 flex flex-col justify-between group hover:border-brand-indigo/50 transition-all duration-300">
-          <div>
-            <div class="flex items-center justify-between mb-4">
-              <span class="text-xs font-mono px-3 py-1 rounded-full bg-brand-indigo/20 text-brand-indigo border border-brand-indigo/30">Flagship AI Recruitment Ecosystem</span>
-              <a href="https://jobnexus.io.vn" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-brand-cyan transition-colors" title="Visit JobNexus.io.vn">
-                <i data-lucide="external-link" class="w-5 h-5"></i>
+      <div class="hairline-list">
+        <article class="system-row">
+          <div class="system-meta">
+            <h3>
+              <a href="https://jobnexus.io.vn" target="_blank" rel="noopener noreferrer" class="inline-ext">
+                JobNexus AI <span aria-hidden="true">↗</span>
               </a>
-            </div>
-            <h3 class="text-2xl font-bold text-white mb-3 group-hover:text-brand-cyan transition-colors">JobNexus AI (jobnexus.io.vn)</h3>
-            <p class="text-slate-300 text-sm leading-relaxed mb-6">
-              Multi-industry AI recruitment &amp; anti-ghost-job intelligence platform built by a <b>14-Subagent Squad</b> across <b>278+ merged PRs</b>. Features automated harvesting across <b>23+ job boards</b> (15,600+ active jobs), One-Strike Veto filtering, AI Net salary normalization, and 768-dim hybrid vector search.
-            </p>
-            <div class="flex flex-wrap gap-2 text-xs font-mono mb-6">
-              <span class="badge">14 Subagents</span>
-              <span class="badge">Next.js 15 &amp; React 19</span>
-              <span class="badge">NestJS 11 &amp; Prisma</span>
-              <span class="badge">Hybrid Vector Search</span>
-              <span class="badge">Playwright E2E</span>
-            </div>
+            </h3>
+            <p class="meta-line" data-i18n="sys_1_role">Career Intelligence &amp; AI Copilot</p>
           </div>
-          <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs text-emerald-400 font-mono flex items-center gap-1.5">
-              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-              <span>Live • 278+ PRs • 15,600+ Jobs</span>
-            </span>
-            <a href="https://jobnexus.io.vn" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-brand-cyan hover:underline flex items-center gap-1">
-              <span>Launch jobnexus.io.vn</span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
+          <div class="system-body">
+            <p data-i18n="sys_1_summary">Multi-industry job intelligence platform indexing 25,000+ active listings across 23+ sources. Combines Hybrid RAG (Qdrant 768-dim vectors + BM25 Reciprocal Rank Fusion), a multiplexed SSE copilot with 6 deterministic MCP tools, 64-bit SimHash deduplication, and a Two-Phase ACID token ledger.</p>
+            <p class="stack-line">Next.js 15 · React 19 · NestJS 11 · PostgreSQL 16 · Qdrant · Redis 7 · Python 3.11</p>
           </div>
-        </div>
+        </article>
 
-        <!-- Project 2: HireDemand Analytics -->
-        <div class="glass-card rounded-3xl p-8 flex flex-col justify-between group hover:border-brand-cyan/50 transition-all duration-300">
-          <div>
-            <div class="flex items-center justify-between mb-4">
-              <span class="text-xs font-mono px-3 py-1 rounded-full bg-brand-cyan/20 text-brand-cyan border border-brand-cyan/30">Market Intelligence Platform</span>
-              <a href="https://hiredemand.io.vn" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-brand-cyan transition-colors" title="Visit HireDemand.io.vn">
-                <i data-lucide="external-link" class="w-5 h-5"></i>
+        <article class="system-row">
+          <div class="system-meta">
+            <h3>
+              <a href="https://hiredemand.io.vn" target="_blank" rel="noopener noreferrer" class="inline-ext">
+                HireDemand Analytics <span aria-hidden="true">↗</span>
               </a>
-            </div>
-            <h3 class="text-2xl font-bold text-white mb-3 group-hover:text-brand-cyan transition-colors">HireDemand Analytics (hiredemand.io.vn)</h3>
-            <p class="text-slate-300 text-sm leading-relaxed mb-6">
-              Dedicated recruitment market &amp; hiring demand analytics platform orchestrated by specialized data &amp; frontend agents. Aggregates cross-industry compensation trends, skill velocity, and regional hiring heatmaps with an isolated PostgreSQL + Redis analytics stack.
-            </p>
-            <div class="flex flex-wrap gap-2 text-xs font-mono mb-6">
-              <span class="badge">Analytics Agents</span>
-              <span class="badge">REST Analytics API</span>
-              <span class="badge">React &amp; Vite Dashboard</span>
-              <span class="badge">PostgreSQL 16</span>
-              <span class="badge">Redis Telemetry</span>
-            </div>
+            </h3>
+            <p class="meta-line" data-i18n="sys_2_role">B2B Labor Market Intelligence</p>
           </div>
-          <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs text-emerald-400 font-mono flex items-center gap-1.5">
-              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-              <span>Live Production Platform</span>
-            </span>
-            <a href="https://hiredemand.io.vn" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-brand-cyan hover:underline flex items-center gap-1">
-              <span>Launch hiredemand.io.vn</span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
+          <div class="system-body">
+            <p data-i18n="sys_2_summary">B2B market demand and compensation benchmarking platform tracking hiring velocity across Vietnamese boards. Powered by 6-hour differential Python ETL pipelines, corporate entity resolution, an RBAC-protected Node.js API, and Redis-cached analytical queries.</p>
+            <p class="stack-line">React 19 · Vite · Node.js · Python 3.11 · PostgreSQL 16 · Redis 7</p>
           </div>
-        </div>
+        </article>
 
-        <!-- Project 3: Git Mechanic Agent & Open Source Bounties -->
-        <div class="glass-card rounded-3xl p-8 md:col-span-2 flex flex-col justify-between group hover:border-brand-violet/50 transition-all duration-300">
-          <div>
-            <div class="flex items-center justify-between mb-4">
-              <span class="text-xs font-mono px-3 py-1 rounded-full bg-brand-violet/20 text-brand-violet border border-brand-violet/30">Autonomous Open-Source Squad</span>
-              <a href="https://github.com/lmduy2612" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-brand-cyan transition-colors" title="View GitHub Profile">
-                <i data-lucide="external-link" class="w-5 h-5"></i>
-              </a>
-            </div>
-            <h3 class="text-2xl font-bold text-white mb-3 group-hover:text-brand-cyan transition-colors">Git Mechanic &amp; Bounty Hunter Fleet</h3>
-            <p class="text-slate-300 text-sm leading-relaxed mb-6">
-              Autonomous brownfield repository solver directed via multi-step TDD agent loops. Scans global open-source bounties (Drips Wave, Stellar Soroban), ingests multi-file AST graphs, and executes isolated test suites until 100% green—delivering <b>51+ merged external PRs</b>.
-            </p>
-            <div class="flex flex-wrap gap-2 text-xs font-mono mb-6">
-              <span class="badge">Autonomous TDD Loop</span>
-              <span class="badge">Stellar Soroban (Rust)</span>
-              <span class="badge">AST Graph Ingestion</span>
-              <span class="badge">Playwright &amp; Pytest</span>
-              <span class="badge">51+ Merged Bounty PRs</span>
-            </div>
+        <article class="system-row">
+          <div class="system-meta">
+            <h3 data-i18n="sys_3_name">LLM Gateway &amp; Quality Systems</h3>
+            <p class="meta-line" data-i18n="sys_3_role">Cost-Aware Routing &amp; Verification</p>
           </div>
-          <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs text-slate-400 font-mono">51+ External Open-Source PRs Merged</span>
-            <a href="https://github.com/lmduy2612" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-brand-cyan hover:underline flex items-center gap-1">
-              <span>Verify on GitHub</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-            </a>
+          <div class="system-body">
+            <p data-i18n="sys_3_summary">Dual-lane LLM routing architecture isolating interactive SSE chat from batched structured extraction, paired with Tree-sitter AST impact analysis, zero-mock contract testing, 3-viewport Playwright E2E gates, and zero-downtime Blue-Green rollouts.</p>
+            <p class="stack-line">TypeScript · Python · Tree-sitter AST · Playwright · Docker · Nginx</p>
           </div>
-        </div>
+        </article>
+      </div>
+    </section>
 
+    <!-- AI-Native Architecture Explorer -->
+    <section id="architecture" class="section">
+      <div class="section-head">
+        <h2 data-i18n="arch_title">AI-Native Architecture</h2>
+        <p class="section-desc" data-i18n="arch_desc">Core patterns powering retrieval accuracy, deterministic tooling, and transactional safety.</p>
       </div>
 
-    </div>
-  </section>
-
-  <!-- Comprehensive Tech Stack Matrix -->
-  <section id="tech-stack" class="py-24 relative z-10 border-t border-slate-800/60">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="text-center max-w-3xl mx-auto mb-16">
-        <h2 class="text-xs font-mono uppercase tracking-widest text-brand-cyan font-bold mb-3">Orchestration &amp; Delivery Stack</h2>
-        <p class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Agentic Control Plane &amp; Target Architectures</p>
-        <p class="text-slate-400 text-base mt-4">The methodology and stack I use to steer coding agents, enforce quality gates, and ship production ecosystems.</p>
+      <div class="tabs-bar" role="tablist" aria-label="Architecture patterns" data-i18n-aria="arch_tablist_label">
+        <button type="button" role="tab" id="tab-rag" aria-selected="true" aria-controls="panel-rag" tabindex="0" class="tab-btn" data-i18n="tab_rag">Hybrid RAG &amp; MCP</button>
+        <button type="button" role="tab" id="tab-refinery" aria-selected="false" aria-controls="panel-refinery" tabindex="-1" class="tab-btn" data-i18n="tab_refinery">Data &amp; LLM Refinery</button>
+        <button type="button" role="tab" id="tab-acid" aria-selected="false" aria-controls="panel-acid" tabindex="-1" class="tab-btn" data-i18n="tab_acid">Distributed ACID &amp; E2E</button>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        
-        <!-- Category 1 -->
-        <div class="glass-card p-6 rounded-2xl">
-          <div class="flex items-center gap-3 mb-6 pb-4 border-b border-slate-800">
-            <i data-lucide="bot" class="w-5 h-5 text-brand-cyan"></i>
-            <h4 class="font-bold text-white text-base">Agentic Control Plane</h4>
-          </div>
-          <ul class="space-y-3 text-sm text-slate-300 font-mono">
-            <li class="flex items-center justify-between"><span>Multi-Agent CLI Fleets</span><span class="text-xs text-brand-cyan">Commander</span></li>
-            <li class="flex items-center justify-between"><span>Zero-Execution CTO Pattern</span><span class="text-xs text-brand-cyan">Architect</span></li>
-            <li class="flex items-center justify-between"><span>AGENTS.md &amp; SKILL.md Design</span><span class="text-xs text-brand-cyan">Specialist</span></li>
-            <li class="flex items-center justify-between"><span>Multi-LLM Failover Routing</span><span class="text-xs text-brand-cyan">Custom</span></li>
-            <li class="flex items-center justify-between"><span>Anti-Ban Rate Pacing Proxy</span><span class="text-xs text-brand-cyan">Custom</span></li>
-            <li class="flex items-center justify-between"><span>Semantic Bi-Encoder RAG</span><span class="text-xs text-brand-cyan">768-dim</span></li>
-          </ul>
-        </div>
-
-        <!-- Category 2 -->
-        <div class="glass-card p-6 rounded-2xl">
-          <div class="flex items-center gap-3 mb-6 pb-4 border-b border-slate-800">
-            <i data-lucide="shield-check" class="w-5 h-5 text-brand-emerald"></i>
-            <h4 class="font-bold text-white text-base">Quality Gates &amp; CI/CD</h4>
-          </div>
-          <ul class="space-y-3 text-sm text-slate-300 font-mono">
-            <li class="flex items-center justify-between"><span>5-Layer Adaptive Gate</span><span class="text-xs text-brand-emerald">Enforced</span></li>
-            <li class="flex items-center justify-between"><span>Zero-Mock Policy Linter</span><span class="text-xs text-brand-emerald">Strict</span></li>
-            <li class="flex items-center justify-between"><span>AI Code &amp; Security Review</span><span class="text-xs text-brand-emerald">Pre-E2E</span></li>
-            <li class="flex items-center justify-between"><span>Playwright 3-Viewport E2E</span><span class="text-xs text-brand-emerald">Pre-PR Gate</span></li>
-            <li class="flex items-center justify-between"><span>Isolated Staging Environments</span><span class="text-xs text-brand-emerald">100% Split</span></li>
-            <li class="flex items-center justify-between"><span>Blue-Green CI/CD Pipelines</span><span class="text-xs text-brand-emerald">Automated</span></li>
-          </ul>
-        </div>
-
-        <!-- Category 3 -->
-        <div class="glass-card p-6 rounded-2xl">
-          <div class="flex items-center gap-3 mb-6 pb-4 border-b border-slate-800">
-            <i data-lucide="server" class="w-5 h-5 text-brand-indigo"></i>
-            <h4 class="font-bold text-white text-base">Target Production Stack</h4>
-          </div>
-          <ul class="space-y-3 text-sm text-slate-300 font-mono">
-            <li class="flex items-center justify-between"><span>Next.js 15 &amp; React 19</span><span class="text-xs text-brand-indigo">Frontend</span></li>
-            <li class="flex items-center justify-between"><span>NestJS 11 &amp; FastAPI</span><span class="text-xs text-brand-indigo">Backend</span></li>
-            <li class="flex items-center justify-between"><span>PostgreSQL 16 &amp; Prisma</span><span class="text-xs text-brand-indigo">Database</span></li>
-            <li class="flex items-center justify-between"><span>Qdrant Vector &amp; Redis 7</span><span class="text-xs text-brand-indigo">Search/Queue</span></li>
-            <li class="flex items-center justify-between"><span>Playwright Stealth Harvesters</span><span class="text-xs text-brand-indigo">23+ Boards</span></li>
-            <li class="flex items-center justify-between"><span>Cloudflare Zero-Trust &amp; Linux</span><span class="text-xs text-brand-indigo">Infra</span></li>
-          </ul>
-        </div>
-
+      <div id="panel-rag" role="tabpanel" aria-labelledby="tab-rag" class="tab-panel">
+        <ol class="pipeline-steps">
+          <li>
+            <span class="step-label" data-i18n="rag_s1_k">01 · Guardrail</span>
+            <strong data-i18n="rag_s1_v">Anti-Hijack Intent Router</strong>
+          </li>
+          <li>
+            <span class="step-label" data-i18n="rag_s2_k">02 · Retrieval</span>
+            <strong data-i18n="rag_s2_v">768d Qdrant + BM25 RRF</strong>
+          </li>
+          <li>
+            <span class="step-label" data-i18n="rag_s3_k">03 · Grounding</span>
+            <strong data-i18n="rag_s3_v">6 Deterministic MCP Tools</strong>
+          </li>
+          <li>
+            <span class="step-label" data-i18n="rag_s4_k">04 · Delivery</span>
+            <strong data-i18n="rag_s4_v">Multiplexed SSE Stream</strong>
+          </li>
+        </ol>
+        <ul class="decision-list">
+          <li data-i18n="rag_d1">Fuses dense 768-dim semantic embeddings with PostgreSQL BM25 full-text search via Reciprocal Rank Fusion so exact titles and semantic intent both rank cleanly.</li>
+          <li data-i18n="rag_d2">Offloads calculations, salary normalization, and DB lookups to deterministic MCP tools instead of trusting raw LLM arithmetic.</li>
+          <li data-i18n="rag_d3">Filters internal prompt artifacts via a stream valve before tokens reach the client SSE channel.</li>
+        </ul>
       </div>
 
-    </div>
-  </section>
-
-  <!-- Credibility & GitHub Analytics Section -->
-  <section id="credibility" class="py-24 relative z-10 border-t border-slate-800/60 bg-space-950/40">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="text-center max-w-3xl mx-auto mb-16">
-        <h2 class="text-xs font-mono uppercase tracking-widest text-brand-cyan font-bold mb-3">Track Record &amp; Philosophy</h2>
-        <p class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Agentic Engineering Philosophy</p>
+      <div id="panel-refinery" role="tabpanel" aria-labelledby="tab-refinery" class="tab-panel" hidden>
+        <ol class="pipeline-steps">
+          <li>
+            <span class="step-label" data-i18n="ref_s1_k">01 · Ingest</span>
+            <strong data-i18n="ref_s1_v">Differential Crawl &amp; Delta Set</strong>
+          </li>
+          <li>
+            <span class="step-label" data-i18n="ref_s2_k">02 · Pre-Filter</span>
+            <strong data-i18n="ref_s2_v">Sub-ms Regex Veto</strong>
+          </li>
+          <li>
+            <span class="step-label" data-i18n="ref_s3_k">03 · Dedup</span>
+            <strong data-i18n="ref_s3_v">64-bit SimHash (Hamming &le; 3)</strong>
+          </li>
+          <li>
+            <span class="step-label" data-i18n="ref_s4_k">04 · Enrich</span>
+            <strong data-i18n="ref_s4_v">Batched Structured LLM</strong>
+          </li>
+        </ol>
+        <ul class="decision-list">
+          <li data-i18n="ref_d1">Drops spam, deposit scams, and unchanged records deterministically in Redis and Regex before spending a single LLM token.</li>
+          <li data-i18n="ref_d2">Computes 64-bit SimHash fingerprints across cross-board listings to merge duplicates within Hamming distance 3.</li>
+          <li data-i18n="ref_d3">Batches structured JSON extraction and Ghost Job freshness scoring on low-latency models separate from user-facing chat traffic.</li>
+        </ul>
       </div>
 
-      <!-- Philosophy Quote Box -->
-      <div class="max-w-4xl mx-auto mb-16 p-8 rounded-3xl bg-gradient-to-r from-brand-indigo/10 via-space-850 to-brand-cyan/10 border border-slate-700/80 shadow-2xl relative">
-        <span class="text-5xl font-serif text-brand-indigo/40 absolute top-4 left-6">“</span>
-        <blockquote class="text-slate-200 text-lg sm:text-xl italic font-serif leading-relaxed pl-8 pr-4">
-          The future of software engineering is not typing faster—it is architecting deterministic agent flows, crystal-clear context boundaries, and uncompromising verification gates so autonomous coding squads can build resilient systems at scale.
-        </blockquote>
-        <div class="mt-4 text-right text-xs font-mono text-slate-400">
-          — Duy Luong, <span class="text-brand-cyan">@lmduy2612</span> (Agentic Workflow Architect)
-        </div>
+      <div id="panel-acid" role="tabpanel" aria-labelledby="tab-acid" class="tab-panel" hidden>
+        <ol class="pipeline-steps">
+          <li>
+            <span class="step-label" data-i18n="acid_s1_k">01 · Lock</span>
+            <strong data-i18n="acid_s1_v">Row-Locked Reserve</strong>
+          </li>
+          <li>
+            <span class="step-label" data-i18n="acid_s2_k">02 · Execute</span>
+            <strong data-i18n="acid_s2_v">Idempotent AI Call</strong>
+          </li>
+          <li>
+            <span class="step-label" data-i18n="acid_s3_k">03 · Reconcile</span>
+            <strong data-i18n="acid_s3_v">Settle or Auto-Refund</strong>
+          </li>
+          <li>
+            <span class="step-label" data-i18n="acid_s4_k">04 · Release</span>
+            <strong data-i18n="acid_s4_v">3-Viewport E2E &amp; Blue-Green</strong>
+          </li>
+        </ol>
+        <ul class="decision-list">
+          <li data-i18n="acid_d1">Uses PostgreSQL row-level locks to reserve credits prior to AI execution and settle or automatically refund on upstream failure.</li>
+          <li data-i18n="acid_d2">Maps static AST dependencies before refactoring shared modules and enforces zero-mock API contracts against isolated staging databases.</li>
+          <li data-i18n="acid_d3">Verifies desktop, tablet, and mobile viewports via Playwright before switching Blue-Green Nginx upstreams.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Technical Stack -->
+    <section id="stack" class="section">
+      <div class="section-head">
+        <h2 data-i18n="stack_title">Technical Stack</h2>
+        <p class="section-desc" data-i18n="stack_desc">Technologies used daily across retrieval, backend services, interfaces, and delivery.</p>
       </div>
 
-      <!-- Live GitHub Stats Visuals -->
-      <div class="flex flex-wrap items-center justify-center gap-6">
-        <div class="glass-card p-4 rounded-2xl overflow-hidden shadow-xl">
-          <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lmduy2612&theme=tokyonight" alt="GitHub Stats for lmduy2612" loading="lazy" class="max-w-full h-auto" />
+      <dl class="spec-grid">
+        <div class="spec-row">
+          <dt data-i18n="stack_1_k">AI &amp; RAG</dt>
+          <dd>Qdrant (768-dim), BM25 RRF, MCP Tool Calling, Multiplexed SSE, Structured Extraction, SimHash LSH</dd>
         </div>
-        <div class="glass-card p-4 rounded-2xl overflow-hidden shadow-xl">
-          <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lmduy2612&theme=tokyonight" alt="Top Languages for lmduy2612" loading="lazy" class="max-w-full h-auto" />
+        <div class="spec-row">
+          <dt data-i18n="stack_2_k">Backend &amp; Data</dt>
+          <dd>TypeScript, NestJS 11, Node.js, Python 3.11, PostgreSQL 16, Prisma ORM, Redis 7, ACID Ledgers</dd>
         </div>
+        <div class="spec-row">
+          <dt data-i18n="stack_3_k">Frontend &amp; Web</dt>
+          <dd>Next.js 15, React 19, Vite, Tailwind CSS, Semantic HTML5, WCAG AA, Core Web Vitals</dd>
+        </div>
+        <div class="spec-row">
+          <dt data-i18n="stack_4_k">Systems &amp; Quality</dt>
+          <dd>Docker, Playwright E2E, Tree-sitter AST Analysis, Nginx, Systemd, Blue-Green Deployments</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- Open Source -->
+    <section id="open-source" class="section">
+      <div class="section-head">
+        <h2 data-i18n="oss_title">Open-Source Contributions</h2>
+        <p class="section-desc" data-i18n="oss_desc">Selected merged pull requests from 50+ external contributions across TypeScript, Rust, and Go.</p>
       </div>
 
-    </div>
-  </section>
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden" data-i18n="oss_caption">Selected merged pull requests in Heliobond/frontend</caption>
+          <thead>
+            <tr>
+              <th scope="col" data-i18n="oss_col_pr">Pull Request</th>
+              <th scope="col" data-i18n="oss_col_issue">Problem Solved</th>
+              <th scope="col" data-i18n="oss_col_fix">Engineering Fix</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://github.com/Heliobond/frontend/pull/776" target="_blank" rel="noopener noreferrer" class="inline-ext tabular">Heliobond/frontend#776 <span aria-hidden="true">↗</span></a></td>
+              <td data-i18n="pr_1_issue">CSP nonce regex rejected valid Base64 tokens and failed accessibility audit</td>
+              <td data-i18n="pr_1_fix">Updated regex for full Base64 characters (+, /, =) and isolated lockfile changes</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/Heliobond/frontend/pull/766" target="_blank" rel="noopener noreferrer" class="inline-ext tabular">Heliobond/frontend#766 <span aria-hidden="true">↗</span></a></td>
+              <td data-i18n="pr_2_issue">Hard-coded allowHttp: false broke local and plain-HTTP RPC endpoints</td>
+              <td data-i18n="pr_2_fix">Replaced static flag with allowHttpFor(RPC_URL) and dynamic network passphrases</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/Heliobond/frontend/pull/769" target="_blank" rel="noopener noreferrer" class="inline-ext tabular">Heliobond/frontend#769 <span aria-hidden="true">↗</span></a></td>
+              <td data-i18n="pr_3_issue">Port collisions across concurrent E2E production test runs</td>
+              <td data-i18n="pr_3_fix">Enforced dynamic port allocation and disabled reuseExistingServer in Playwright</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/Heliobond/frontend/pull/768" target="_blank" rel="noopener noreferrer" class="inline-ext tabular">Heliobond/frontend#768 <span aria-hidden="true">↗</span></a></td>
+              <td data-i18n="pr_4_issue">Mobile Cumulative Layout Shift (CLS) in hero visual</td>
+              <td data-i18n="pr_4_fix">Rendered static SVG in SSR and reserved explicit CSS container dimensions</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/Heliobond/frontend/pull/779" target="_blank" rel="noopener noreferrer" class="inline-ext tabular">Heliobond/frontend#779 <span aria-hidden="true">↗</span></a></td>
+              <td data-i18n="pr_5_issue">Divergent Soroban contract ABI call assertions in test suite</td>
+              <td data-i18n="pr_5_fix">Pinned contract-spec fixtures and validated every Contract.call against ABI</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
 
-  <!-- Contact & Collaboration Section -->
-  <section id="contact" class="py-24 relative z-10 border-t border-slate-800/60">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      
-      <div class="w-16 h-16 rounded-3xl bg-brand-indigo/20 border border-brand-indigo/40 flex items-center justify-center text-brand-indigo mx-auto mb-8 animate-pulse-slow">
-        <i data-lucide="sparkles" class="w-8 h-8 text-brand-cyan"></i>
+  <footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-lead">
+        <h2 data-i18n="contact_title">Contact</h2>
+        <p data-i18n="contact_desc">Available for Senior Software Engineer and AI-Native Systems roles worldwide.</p>
       </div>
 
-      <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight mb-6">
-        Let's Orchestrate Autonomous Systems Together.
-      </h2>
-
-      <p class="text-slate-300 text-lg leading-relaxed mb-10 max-w-2xl mx-auto">
-        Whether you want to build an AI-native product with multi-agent coding workflows, design automated quality gates, or collaborate on high-impact platforms:
-      </p>
-
-      <!-- Contact Options Box -->
-      <div class="glass-card p-8 rounded-3xl max-w-xl mx-auto mb-10 text-left space-y-4">
-        <div class="flex items-center justify-between p-3.5 rounded-xl bg-space-900 border border-slate-800">
-          <div class="flex items-center gap-3">
-            <i data-lucide="github" class="w-5 h-5 text-brand-cyan"></i>
-            <div>
-              <div class="text-xs text-slate-400 font-mono">GitHub Profile</div>
-              <div class="text-sm font-semibold text-white">github.com/lmduy2612</div>
-            </div>
-          </div>
-          <a href="https://github.com/lmduy2612" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-mono font-medium text-slate-200 transition-colors">
-            Visit ↗
-          </a>
-        </div>
-
-        <div class="flex items-center justify-between p-3.5 rounded-xl bg-space-900 border border-slate-800">
-          <div class="flex items-center gap-3">
-            <i data-lucide="mail" class="w-5 h-5 text-brand-indigo"></i>
-            <div>
-              <div class="text-xs text-slate-400 font-mono">Direct Communication</div>
-              <div class="text-sm font-semibold text-white">lmduy2612@gmail.com</div>
-            </div>
-          </div>
-          <button onclick="copyToClipboard('lmduy2612@gmail.com', this)" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-mono font-medium text-slate-200 transition-colors">
-            Copy
-          </button>
-        </div>
-
-        <div class="flex items-center justify-between p-3.5 rounded-xl bg-space-900 border border-slate-800">
-          <div class="flex items-center gap-3">
-            <i data-lucide="map-pin" class="w-5 h-5 text-brand-emerald"></i>
-            <div>
-              <div class="text-xs text-slate-400 font-mono">Location &amp; Operations</div>
-              <div class="text-sm font-semibold text-white">Vietnam 🇻🇳 • Global Remote Agentic Engineering</div>
-            </div>
-          </div>
-          <span class="text-xs font-mono text-emerald-400 font-medium">Active</span>
-        </div>
-
-        <!-- Binance Pay Sponsor Option -->
-        <div class="p-4 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-left">
-          <div class="flex flex-col sm:flex-row items-center gap-4">
-            <img src="assets/images/binance-qr.png" alt="Binance Pay QR Code" loading="lazy" class="w-28 h-auto rounded-xl shadow-lg border border-amber-500/30 bg-black/40" />
-            <div class="space-y-1 text-left">
-              <div class="flex items-center gap-2">
-                <span class="inline-block w-2.5 h-2.5 rounded-full bg-amber-400 animate-pulse"></span>
-                <span class="text-xs font-mono font-bold text-amber-400 uppercase tracking-wider">Sponsor via Binance Pay</span>
-              </div>
-              <div class="text-sm font-semibold text-white">Binance ID: <code class="font-mono text-amber-300 font-bold">524179009</code></div>
-              <p class="text-xs text-slate-300 leading-relaxed">
-                Scan with Binance App to sponsor open-source engineering, model computation, and autonomous agent ecosystems.
-              </p>
-              <button onclick="copyToClipboard('524179009', this)" class="mt-2 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 text-xs font-mono font-medium text-amber-300 border border-amber-500/40 transition-colors">
-                <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy Binance ID
-              </button>
-            </div>
-          </div>
-        </div>
+      <div class="footer-actions">
+        <a href="mailto:lmduy2612@gmail.com" class="btn-primary">lmduy2612@gmail.com</a>
+        <button type="button" id="copy-email" class="btn-secondary" data-email="lmduy2612@gmail.com" data-i18n="copy_email">Copy Email</button>
+        <span id="copy-status" class="copy-status" aria-live="polite"></span>
       </div>
 
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="py-12 border-t border-slate-800/80 bg-space-950 text-slate-400 text-xs font-mono">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div>
-        <span>© 2026 Duy Luong (<a href="https://github.com/lmduy2612" class="text-slate-300 hover:underline">@lmduy2612</a>). All rights reserved.</span>
-      </div>
-      <div class="flex items-center gap-4">
-        <span>Orchestrated via <b class="text-brand-indigo">Multi-Agent Workflows</b></span>
-        <span>•</span>
-        <a href="#hero" class="text-brand-cyan hover:underline">Back to Top ↑</a>
+      <div class="footer-links">
+        <span>© 2026 Duy Luong (@lmduy2612) · Vietnam</span>
+        <nav aria-label="External links" class="footer-nav">
+          <a href="https://github.com/lmduy2612" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://jobnexus.io.vn" target="_blank" rel="noopener noreferrer">JobNexus AI ↗</a>
+          <a href="https://hiredemand.io.vn" target="_blank" rel="noopener noreferrer">HireDemand ↗</a>
+        </nav>
       </div>
     </div>
   </footer>
-
-  <!-- Scripts -->
-  <script src="app.js"></script>
-  <script>
-    // Initialize Lucide Icons
-    lucide.createIcons();
-  </script>
 </body>
 </html>
