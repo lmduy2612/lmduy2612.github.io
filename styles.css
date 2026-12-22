@@ -375,6 +375,14 @@ button {
   padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(2rem, 4vw, 3.25rem);
 }
 
+.availability-line {
+  margin-block-end: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  color: var(--accent);
+}
+
 .hero h1 {
   max-width: 24ch;
   font-size: var(--fs-h1);
@@ -398,14 +406,23 @@ button {
   margin-block-start: 1.75rem;
 }
 
-/* Flat Hairline Metrics Strip */
-.metrics-strip {
+/* Flat Hairline Metrics & Terms Strips */
+.metrics-strip,
+.terms-strip {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
   gap: 1.25rem 2rem;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.metrics-strip {
   margin-block-start: 2.75rem;
   padding-block-start: 1.75rem;
-  border-top: 1px solid var(--border-hairline);
+}
+
+.terms-strip {
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--border-hairline);
 }
 
 .metric-item {
@@ -513,6 +530,34 @@ button {
   color: var(--accent);
 }
 
+.system-preview {
+  margin: 1rem 0 0;
+}
+
+.system-preview a {
+  display: block;
+  border: 1px solid var(--border-hairline);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  transition: border-color var(--t-fast);
+}
+
+.system-preview a:hover {
+  border-color: var(--accent);
+}
+
+.system-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.system-preview figcaption {
+  margin-block-start: 0.5rem;
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+
 .spec-row dt {
   font-size: var(--fs-sm);
   font-weight: 600;
@@ -580,6 +625,11 @@ button {
 .pipeline-steps strong {
   font-weight: 600;
   color: var(--text-strong);
+}
+
+.step-desc {
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
 }
 
 .decision-list {
