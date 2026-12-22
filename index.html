@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Duy Luong (@lmduy2612) — Senior Software Engineer · AI-Native Systems</title>
-  <meta name="description" content="Duy Luong (@lmduy2612) — Senior Software Engineer building production Hybrid RAG engines, streaming LLM pipelines, and distributed backends." />
+  <title>Duy Luong (@lmduy2612) — Freelance Senior Software Engineer · AI-Native Systems</title>
+  <meta name="description" content="Duy Luong (@lmduy2612) — Freelance Senior Software Engineer available for remote projects: production Hybrid RAG engines, streaming LLM pipelines, and distributed backends." />
   <link rel="canonical" href="https://lmduy2612.github.io/" />
 
   <meta name="color-scheme" content="light dark" />
@@ -12,6 +12,7 @@
     try {
       var savedScheme = localStorage.getItem("color-scheme");
       if (savedScheme === "light" || savedScheme === "dark") {
+        document.documentElement.dataset.theme = savedScheme;
         document.querySelector('meta[name="color-scheme"]').content = savedScheme;
       }
     } catch (e) {}
@@ -20,8 +21,8 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://lmduy2612.github.io/" />
-  <meta property="og:title" content="Duy Luong (@lmduy2612) — Senior Software Engineer · AI-Native Systems" />
-  <meta property="og:description" content="Production Hybrid RAG engines, multiplexed SSE LLM pipelines, and resilient distributed backends." />
+  <meta property="og:title" content="Duy Luong (@lmduy2612) — Freelance Senior Software Engineer · AI-Native Systems" />
+  <meta property="og:description" content="Available for remote freelance &amp; contract engagements: production Hybrid RAG engines, multiplexed SSE LLM pipelines, and resilient distributed backends." />
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -32,7 +33,7 @@
     "alternateName": "lmduy2612",
     "url": "https://lmduy2612.github.io/",
     "email": "mailto:lmduy2612@gmail.com",
-    "jobTitle": "Senior Software Engineer — AI-Native Systems",
+    "jobTitle": "Freelance Senior Software Engineer — AI-Native Systems",
     "address": {
       "@type": "PostalAddress",
       "addressCountry": "VN"
@@ -58,7 +59,18 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link
+    rel="preload"
+    as="style"
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    onload="this.onload=null;this.rel='stylesheet'"
+  />
+  <noscript>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    />
+  </noscript>
 
   <link rel="stylesheet" href="styles.css" />
   <script src="app.js" defer></script>
@@ -107,15 +119,15 @@
     <!-- Hero -->
     <section class="hero">
       <h1 id="main-content" tabindex="-1" data-i18n="hero_title">Senior Software Engineer building AI-Native systems.</h1>
-      <p class="hero-lead" data-i18n="hero_lead">I design production Hybrid RAG engines, streaming LLM pipelines, and resilient distributed backends from Vietnam.</p>
+      <p class="hero-lead" data-i18n="hero_lead">Available for remote freelance &amp; contract projects worldwide — I design production Hybrid RAG engines, streaming LLM pipelines, and resilient distributed backends from Vietnam.</p>
 
       <div class="hero-actions">
-        <a href="#systems" class="btn-primary" data-i18n="hero_cta">Explore Systems</a>
+        <a href="#contact" class="btn-primary" data-i18n="hero_cta">Start a Project</a>
+        <a href="#systems" class="btn-link" data-i18n="hero_systems">Explore Systems</a>
         <a href="https://github.com/lmduy2612" target="_blank" rel="noopener noreferrer" class="btn-link">
           <span data-i18n="hero_github">GitHub Profile</span>
           <span aria-hidden="true">↗</span>
         </a>
-        <a href="#contact" class="btn-link" data-i18n="hero_contact">Contact</a>
       </div>
 
       <dl class="metrics-strip">
@@ -360,8 +372,8 @@
   <footer id="contact" class="site-footer">
     <div class="container footer-inner">
       <div class="footer-lead">
-        <h2 data-i18n="contact_title">Contact</h2>
-        <p data-i18n="contact_desc">Available for Senior Software Engineer and AI-Native Systems roles worldwide.</p>
+        <h2 data-i18n="contact_title">Freelance &amp; Contract Inquiries</h2>
+        <p data-i18n="contact_desc">Available for remote freelance, contract, and technical advisory engagements worldwide — Hybrid RAG, LLM pipelines, and distributed backends.</p>
       </div>
 
       <div class="footer-actions">
