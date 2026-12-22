@@ -6,11 +6,9 @@
   color-scheme: light dark;
 
   /* Raw Indigo + Slate palette */
-  --indigo-50: #eef2ff;
   --indigo-400: #818cf8;
   --indigo-600: #4f46e5;
   --indigo-700: #4338ca;
-  --indigo-950: #1e1b4b;
 
   --slate-0: #ffffff;
   --slate-50: #f8fafc;
@@ -31,7 +29,6 @@
   --text-body: light-dark(var(--slate-700), var(--slate-300));
   --text-muted: light-dark(var(--slate-600), var(--slate-400));
   --accent: light-dark(var(--indigo-600), var(--indigo-400));
-  --accent-soft: light-dark(var(--indigo-50), var(--indigo-950));
   --accent-on: var(--slate-0);
   --scrollbar-thumb: light-dark(var(--slate-300), var(--slate-700));
   --scrollbar-track: light-dark(var(--slate-100), var(--slate-900));
@@ -68,7 +65,6 @@
     --text-body: var(--slate-700);
     --text-muted: var(--slate-600);
     --accent: var(--indigo-600);
-    --accent-soft: var(--indigo-50);
     --scrollbar-thumb: var(--slate-300);
     --scrollbar-track: var(--slate-100);
   }
@@ -80,7 +76,6 @@
     --text-body: var(--slate-300);
     --text-muted: var(--slate-400);
     --accent: var(--indigo-400);
-    --accent-soft: var(--indigo-950);
     --scrollbar-thumb: var(--slate-700);
     --scrollbar-track: var(--slate-900);
   }
@@ -93,7 +88,6 @@
       --text-body: var(--slate-300);
       --text-muted: var(--slate-400);
       --accent: var(--indigo-400);
-      --accent-soft: var(--indigo-950);
       --scrollbar-thumb: var(--slate-700);
       --scrollbar-track: var(--slate-900);
     }
@@ -197,8 +191,7 @@ button {
 .btn-primary,
 .btn-secondary,
 .btn-link,
-.icon-btn,
-.lang-btn {
+.icon-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -347,35 +340,13 @@ button {
   gap: 0.5rem;
 }
 
-.lang-switch {
-  display: inline-flex;
-  border: 1px solid var(--border-hairline);
-  border-radius: var(--radius-sm);
-  overflow: hidden;
-}
-
-.lang-btn {
-  min-block-size: 2.25rem;
-  min-inline-size: 2.5rem;
-  padding: 0.25rem 0.625rem;
-  border: 0;
-  background-color: transparent;
-  color: var(--text-muted);
-  transition: background-color var(--t-fast), color var(--t-fast);
-}
-
-.lang-btn[aria-pressed="true"] {
-  background-color: var(--accent-soft);
-  color: var(--accent);
-}
-
 .icon-btn {
   min-block-size: 2.25rem;
   min-inline-size: 2.25rem;
   padding: 0.375rem;
 }
 
-/* Attribute-driven icon & accessible label switching (no :has() root scans) */
+/* Attribute-driven icon & accessible label switching */
 .icon-sun,
 .theme-label-to-light {
   display: none;
@@ -703,7 +674,6 @@ td:first-child {
 /* Coarse pointer hit-target bump */
 @media (pointer: coarse) {
   .nav-list a,
-  .lang-btn,
   .icon-btn,
   .btn-primary,
   .btn-secondary,

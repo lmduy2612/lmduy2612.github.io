@@ -76,7 +76,7 @@
   <script src="app.js" defer></script>
 </head>
 <body>
-  <a href="#main-content" class="skip-link" data-i18n="skip">Skip to main content</a>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <header class="site-header">
     <div class="container header-inner">
@@ -87,19 +87,14 @@
 
       <nav aria-label="Primary" class="site-nav">
         <ul class="nav-list">
-          <li><a href="#systems" data-i18n="nav_systems">Systems</a></li>
-          <li><a href="#architecture" data-i18n="nav_architecture">Architecture</a></li>
-          <li><a href="#stack" data-i18n="nav_stack">Stack</a></li>
-          <li><a href="#open-source" data-i18n="nav_oss">Open Source</a></li>
+          <li><a href="#systems">Systems</a></li>
+          <li><a href="#architecture">Architecture</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a href="#open-source">Open Source</a></li>
         </ul>
       </nav>
 
       <div class="header-controls">
-        <div class="lang-switch" role="group" aria-label="Language switcher" data-i18n-aria="lang_switcher_label">
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
-          <button type="button" class="lang-btn" data-lang="vi" aria-pressed="false">VI</button>
-        </div>
-
         <button type="button" id="theme-toggle" class="icon-btn">
           <svg class="icon-moon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
@@ -108,8 +103,8 @@
             <circle cx="12" cy="12" r="4"/>
             <path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
           </svg>
-          <span class="visually-hidden theme-label-to-dark" data-i18n="theme_to_dark">Switch to dark theme</span>
-          <span class="visually-hidden theme-label-to-light" data-i18n="theme_to_light">Switch to light theme</span>
+          <span class="visually-hidden theme-label-to-dark">Switch to dark theme</span>
+          <span class="visually-hidden theme-label-to-light">Switch to light theme</span>
         </button>
       </div>
     </div>
@@ -118,33 +113,33 @@
   <main class="container">
     <!-- Hero -->
     <section class="hero">
-      <h1 id="main-content" tabindex="-1" data-i18n="hero_title">Senior Software Engineer building AI-Native systems.</h1>
-      <p class="hero-lead" data-i18n="hero_lead">Available for remote freelance &amp; contract projects worldwide — I design production Hybrid RAG engines, streaming LLM pipelines, and resilient distributed backends from Vietnam.</p>
+      <h1 id="main-content" tabindex="-1">Senior Software Engineer building AI-Native systems.</h1>
+      <p class="hero-lead">Available for remote freelance &amp; contract projects worldwide — I design production Hybrid RAG engines, streaming LLM pipelines, and resilient distributed backends from Vietnam.</p>
 
       <div class="hero-actions">
-        <a href="#contact" class="btn-primary" data-i18n="hero_cta">Start a Project</a>
-        <a href="#systems" class="btn-link" data-i18n="hero_systems">Explore Systems</a>
+        <a href="#contact" class="btn-primary">Start a Project</a>
+        <a href="#systems" class="btn-link">Explore Systems</a>
         <a href="https://github.com/lmduy2612" target="_blank" rel="noopener noreferrer" class="btn-link">
-          <span data-i18n="hero_github">GitHub Profile</span>
+          <span>GitHub Profile</span>
           <span aria-hidden="true">↗</span>
         </a>
       </div>
 
       <dl class="metrics-strip">
         <div class="metric-item">
-          <dt data-i18n="metric_1_label">GitHub Engineering</dt>
+          <dt>GitHub Engineering</dt>
           <dd class="tabular">2017–2026</dd>
         </div>
         <div class="metric-item">
-          <dt data-i18n="metric_2_label">Live Indexed Records</dt>
+          <dt>Live Indexed Records</dt>
           <dd class="tabular">25,000+</dd>
         </div>
         <div class="metric-item">
-          <dt data-i18n="metric_3_label">Hybrid RAG Retrieval</dt>
+          <dt>Hybrid RAG Retrieval</dt>
           <dd class="tabular">768d + BM25</dd>
         </div>
         <div class="metric-item">
-          <dt data-i18n="metric_4_label">Merged OSS PRs</dt>
+          <dt>Merged OSS PRs</dt>
           <dd class="tabular">50+</dd>
         </div>
       </dl>
@@ -153,8 +148,8 @@
     <!-- Production Systems -->
     <section id="systems" class="section">
       <div class="section-head">
-        <h2 data-i18n="systems_title">Production Systems</h2>
-        <p class="section-desc" data-i18n="systems_desc">Live AI-Native platforms and backend infrastructure engineered for reliability and throughput.</p>
+        <h2>Production Systems</h2>
+        <p class="section-desc">Live AI-Native platforms and backend infrastructure engineered for reliability and throughput.</p>
       </div>
 
       <div class="hairline-list">
@@ -165,10 +160,10 @@
                 JobNexus AI <span aria-hidden="true">↗</span>
               </a>
             </h3>
-            <p class="meta-line" data-i18n="sys_1_role">Career Intelligence &amp; AI Copilot</p>
+            <p class="meta-line">Career Intelligence &amp; AI Copilot</p>
           </div>
           <div class="system-body">
-            <p data-i18n="sys_1_summary">Multi-industry job intelligence platform indexing 25,000+ active listings across 23+ sources. Combines Hybrid RAG (Qdrant 768-dim vectors + BM25 Reciprocal Rank Fusion), a multiplexed SSE copilot with 6 deterministic MCP tools, 64-bit SimHash deduplication, and a Two-Phase ACID token ledger.</p>
+            <p>Multi-industry job intelligence platform indexing 25,000+ active listings across 23+ sources. Combines Hybrid RAG (Qdrant 768-dim vectors + BM25 Reciprocal Rank Fusion), a multiplexed SSE copilot with 6 deterministic MCP tools, 64-bit SimHash deduplication, and a Two-Phase ACID token ledger.</p>
             <p class="stack-line">Next.js 15 · React 19 · NestJS 11 · PostgreSQL 16 · Qdrant · Redis 7 · Python 3.11</p>
           </div>
         </article>
@@ -180,21 +175,21 @@
                 HireDemand Analytics <span aria-hidden="true">↗</span>
               </a>
             </h3>
-            <p class="meta-line" data-i18n="sys_2_role">B2B Labor Market Intelligence</p>
+            <p class="meta-line">B2B Labor Market Intelligence</p>
           </div>
           <div class="system-body">
-            <p data-i18n="sys_2_summary">B2B market demand and compensation benchmarking platform tracking hiring velocity across Vietnamese boards. Powered by 6-hour differential Python ETL pipelines, corporate entity resolution, an RBAC-protected Node.js API, and Redis-cached analytical queries.</p>
+            <p>B2B market demand and compensation benchmarking platform tracking hiring velocity across Vietnamese boards. Powered by 6-hour differential Python ETL pipelines, corporate entity resolution, an RBAC-protected Node.js API, and Redis-cached analytical queries.</p>
             <p class="stack-line">React 19 · Vite · Node.js · Python 3.11 · PostgreSQL 16 · Redis 7</p>
           </div>
         </article>
 
         <article class="system-row">
           <div class="system-meta">
-            <h3 data-i18n="sys_3_name">LLM Gateway &amp; Quality Systems</h3>
-            <p class="meta-line" data-i18n="sys_3_role">Cost-Aware Routing &amp; Verification</p>
+            <h3>LLM Gateway &amp; Quality Systems</h3>
+            <p class="meta-line">Cost-Aware Routing &amp; Verification</p>
           </div>
           <div class="system-body">
-            <p data-i18n="sys_3_summary">Dual-lane LLM routing architecture isolating interactive SSE chat from batched structured extraction, paired with Tree-sitter AST impact analysis, zero-mock contract testing, 3-viewport Playwright E2E gates, and zero-downtime Blue-Green rollouts.</p>
+            <p>Dual-lane LLM routing architecture isolating interactive SSE chat from batched structured extraction, paired with Tree-sitter AST impact analysis, zero-mock contract testing, 3-viewport Playwright E2E gates, and zero-downtime Blue-Green rollouts.</p>
             <p class="stack-line">TypeScript · Python · Tree-sitter AST · Playwright · Docker · Nginx</p>
           </div>
         </article>
@@ -204,91 +199,91 @@
     <!-- AI-Native Architecture Explorer -->
     <section id="architecture" class="section">
       <div class="section-head">
-        <h2 data-i18n="arch_title">AI-Native Architecture</h2>
-        <p class="section-desc" data-i18n="arch_desc">Core patterns powering retrieval accuracy, deterministic tooling, and transactional safety.</p>
+        <h2>AI-Native Architecture</h2>
+        <p class="section-desc">Core patterns powering retrieval accuracy, deterministic tooling, and transactional safety.</p>
       </div>
 
-      <div class="tabs-bar" role="tablist" aria-label="Architecture patterns" data-i18n-aria="arch_tablist_label">
-        <button type="button" role="tab" id="tab-rag" aria-selected="true" aria-controls="panel-rag" tabindex="0" class="tab-btn" data-i18n="tab_rag">Hybrid RAG &amp; MCP</button>
-        <button type="button" role="tab" id="tab-refinery" aria-selected="false" aria-controls="panel-refinery" tabindex="-1" class="tab-btn" data-i18n="tab_refinery">Data &amp; LLM Refinery</button>
-        <button type="button" role="tab" id="tab-acid" aria-selected="false" aria-controls="panel-acid" tabindex="-1" class="tab-btn" data-i18n="tab_acid">Distributed ACID &amp; E2E</button>
+      <div class="tabs-bar" role="tablist" aria-label="Architecture patterns">
+        <button type="button" role="tab" id="tab-rag" aria-selected="true" aria-controls="panel-rag" tabindex="0" class="tab-btn">Hybrid RAG &amp; MCP</button>
+        <button type="button" role="tab" id="tab-refinery" aria-selected="false" aria-controls="panel-refinery" tabindex="-1" class="tab-btn">Data &amp; LLM Refinery</button>
+        <button type="button" role="tab" id="tab-acid" aria-selected="false" aria-controls="panel-acid" tabindex="-1" class="tab-btn">Distributed ACID &amp; E2E</button>
       </div>
 
       <div id="panel-rag" role="tabpanel" aria-labelledby="tab-rag" class="tab-panel">
         <ol class="pipeline-steps">
           <li>
-            <span class="step-label" data-i18n="rag_s1_k">01 · Guardrail</span>
-            <strong data-i18n="rag_s1_v">Anti-Hijack Intent Router</strong>
+            <span class="step-label">01 · Guardrail</span>
+            <strong>Anti-Hijack Intent Router</strong>
           </li>
           <li>
-            <span class="step-label" data-i18n="rag_s2_k">02 · Retrieval</span>
-            <strong data-i18n="rag_s2_v">768d Qdrant + BM25 RRF</strong>
+            <span class="step-label">02 · Retrieval</span>
+            <strong>768d Qdrant + BM25 RRF</strong>
           </li>
           <li>
-            <span class="step-label" data-i18n="rag_s3_k">03 · Grounding</span>
-            <strong data-i18n="rag_s3_v">6 Deterministic MCP Tools</strong>
+            <span class="step-label">03 · Grounding</span>
+            <strong>6 Deterministic MCP Tools</strong>
           </li>
           <li>
-            <span class="step-label" data-i18n="rag_s4_k">04 · Delivery</span>
-            <strong data-i18n="rag_s4_v">Multiplexed SSE Stream</strong>
+            <span class="step-label">04 · Delivery</span>
+            <strong>Multiplexed SSE Stream</strong>
           </li>
         </ol>
         <ul class="decision-list">
-          <li data-i18n="rag_d1">Fuses dense 768-dim semantic embeddings with PostgreSQL BM25 full-text search via Reciprocal Rank Fusion so exact titles and semantic intent both rank cleanly.</li>
-          <li data-i18n="rag_d2">Offloads calculations, salary normalization, and DB lookups to deterministic MCP tools instead of trusting raw LLM arithmetic.</li>
-          <li data-i18n="rag_d3">Filters internal prompt artifacts via a stream valve before tokens reach the client SSE channel.</li>
+          <li>Fuses dense 768-dim semantic embeddings with PostgreSQL BM25 full-text search via Reciprocal Rank Fusion so exact titles and semantic intent both rank cleanly.</li>
+          <li>Offloads calculations, salary normalization, and DB lookups to deterministic MCP tools instead of trusting raw LLM arithmetic.</li>
+          <li>Filters internal prompt artifacts via a stream valve before tokens reach the client SSE channel.</li>
         </ul>
       </div>
 
       <div id="panel-refinery" role="tabpanel" aria-labelledby="tab-refinery" class="tab-panel" hidden>
         <ol class="pipeline-steps">
           <li>
-            <span class="step-label" data-i18n="ref_s1_k">01 · Ingest</span>
-            <strong data-i18n="ref_s1_v">Differential Crawl &amp; Delta Set</strong>
+            <span class="step-label">01 · Ingest</span>
+            <strong>Differential Crawl &amp; Delta Set</strong>
           </li>
           <li>
-            <span class="step-label" data-i18n="ref_s2_k">02 · Pre-Filter</span>
-            <strong data-i18n="ref_s2_v">Sub-ms Regex Veto</strong>
+            <span class="step-label">02 · Pre-Filter</span>
+            <strong>Sub-ms Regex Veto</strong>
           </li>
           <li>
-            <span class="step-label" data-i18n="ref_s3_k">03 · Dedup</span>
-            <strong data-i18n="ref_s3_v">64-bit SimHash (Hamming &le; 3)</strong>
+            <span class="step-label">03 · Dedup</span>
+            <strong>64-bit SimHash (Hamming &le; 3)</strong>
           </li>
           <li>
-            <span class="step-label" data-i18n="ref_s4_k">04 · Enrich</span>
-            <strong data-i18n="ref_s4_v">Batched Structured LLM</strong>
+            <span class="step-label">04 · Enrich</span>
+            <strong>Batched Structured LLM</strong>
           </li>
         </ol>
         <ul class="decision-list">
-          <li data-i18n="ref_d1">Drops spam, deposit scams, and unchanged records deterministically in Redis and Regex before spending a single LLM token.</li>
-          <li data-i18n="ref_d2">Computes 64-bit SimHash fingerprints across cross-board listings to merge duplicates within Hamming distance 3.</li>
-          <li data-i18n="ref_d3">Batches structured JSON extraction and Ghost Job freshness scoring on low-latency models separate from user-facing chat traffic.</li>
+          <li>Drops spam, deposit scams, and unchanged records deterministically in Redis and Regex before spending a single LLM token.</li>
+          <li>Computes 64-bit SimHash fingerprints across cross-board listings to merge duplicates within Hamming distance 3.</li>
+          <li>Batches structured JSON extraction and Ghost Job freshness scoring on low-latency models separate from user-facing chat traffic.</li>
         </ul>
       </div>
 
       <div id="panel-acid" role="tabpanel" aria-labelledby="tab-acid" class="tab-panel" hidden>
         <ol class="pipeline-steps">
           <li>
-            <span class="step-label" data-i18n="acid_s1_k">01 · Lock</span>
-            <strong data-i18n="acid_s1_v">Row-Locked Reserve</strong>
+            <span class="step-label">01 · Lock</span>
+            <strong>Row-Locked Reserve</strong>
           </li>
           <li>
-            <span class="step-label" data-i18n="acid_s2_k">02 · Execute</span>
-            <strong data-i18n="acid_s2_v">Idempotent AI Call</strong>
+            <span class="step-label">02 · Execute</span>
+            <strong>Idempotent AI Call</strong>
           </li>
           <li>
-            <span class="step-label" data-i18n="acid_s3_k">03 · Reconcile</span>
-            <strong data-i18n="acid_s3_v">Settle or Auto-Refund</strong>
+            <span class="step-label">03 · Reconcile</span>
+            <strong>Settle or Auto-Refund</strong>
           </li>
           <li>
-            <span class="step-label" data-i18n="acid_s4_k">04 · Release</span>
-            <strong data-i18n="acid_s4_v">3-Viewport E2E &amp; Blue-Green</strong>
+            <span class="step-label">04 · Release</span>
+            <strong>3-Viewport E2E &amp; Blue-Green</strong>
           </li>
         </ol>
         <ul class="decision-list">
-          <li data-i18n="acid_d1">Uses PostgreSQL row-level locks to reserve credits prior to AI execution and settle or automatically refund on upstream failure.</li>
-          <li data-i18n="acid_d2">Maps static AST dependencies before refactoring shared modules and enforces zero-mock API contracts against isolated staging databases.</li>
-          <li data-i18n="acid_d3">Verifies desktop, tablet, and mobile viewports via Playwright before switching Blue-Green Nginx upstreams.</li>
+          <li>Uses PostgreSQL row-level locks to reserve credits prior to AI execution and settle or automatically refund on upstream failure.</li>
+          <li>Maps static AST dependencies before refactoring shared modules and enforces zero-mock API contracts against isolated staging databases.</li>
+          <li>Verifies desktop, tablet, and mobile viewports via Playwright before switching Blue-Green Nginx upstreams.</li>
         </ul>
       </div>
     </section>
@@ -296,25 +291,25 @@
     <!-- Technical Stack -->
     <section id="stack" class="section">
       <div class="section-head">
-        <h2 data-i18n="stack_title">Technical Stack</h2>
-        <p class="section-desc" data-i18n="stack_desc">Technologies used daily across retrieval, backend services, interfaces, and delivery.</p>
+        <h2>Technical Stack</h2>
+        <p class="section-desc">Technologies used daily across retrieval, backend services, interfaces, and delivery.</p>
       </div>
 
       <dl class="spec-grid">
         <div class="spec-row">
-          <dt data-i18n="stack_1_k">AI &amp; RAG</dt>
+          <dt>AI &amp; RAG</dt>
           <dd>Qdrant (768-dim), BM25 RRF, MCP Tool Calling, Multiplexed SSE, Structured Extraction, SimHash LSH</dd>
         </div>
         <div class="spec-row">
-          <dt data-i18n="stack_2_k">Backend &amp; Data</dt>
+          <dt>Backend &amp; Data</dt>
           <dd>TypeScript, NestJS 11, Node.js, Python 3.11, PostgreSQL 16, Prisma ORM, Redis 7, ACID Ledgers</dd>
         </div>
         <div class="spec-row">
-          <dt data-i18n="stack_3_k">Frontend &amp; Web</dt>
+          <dt>Frontend &amp; Web</dt>
           <dd>Next.js 15, React 19, Vite, Tailwind CSS, Semantic HTML5, WCAG AA, Core Web Vitals</dd>
         </div>
         <div class="spec-row">
-          <dt data-i18n="stack_4_k">Systems &amp; Quality</dt>
+          <dt>Systems &amp; Quality</dt>
           <dd>Docker, Playwright E2E, Tree-sitter AST Analysis, Nginx, Systemd, Blue-Green Deployments</dd>
         </div>
       </dl>
@@ -323,45 +318,45 @@
     <!-- Open Source -->
     <section id="open-source" class="section">
       <div class="section-head">
-        <h2 data-i18n="oss_title">Open-Source Contributions</h2>
-        <p class="section-desc" data-i18n="oss_desc">Selected merged pull requests from 50+ external contributions across TypeScript, Rust, and Go.</p>
+        <h2>Open-Source Contributions</h2>
+        <p class="section-desc">Selected merged pull requests from 50+ external contributions across TypeScript, Rust, and Go.</p>
       </div>
 
       <div class="table-wrap">
         <table>
-          <caption class="visually-hidden" data-i18n="oss_caption">Selected merged pull requests in Heliobond/frontend</caption>
+          <caption class="visually-hidden">Selected merged pull requests in Heliobond/frontend</caption>
           <thead>
             <tr>
-              <th scope="col" data-i18n="oss_col_pr">Pull Request</th>
-              <th scope="col" data-i18n="oss_col_issue">Problem Solved</th>
-              <th scope="col" data-i18n="oss_col_fix">Engineering Fix</th>
+              <th scope="col">Pull Request</th>
+              <th scope="col">Problem Solved</th>
+              <th scope="col">Engineering Fix</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td><a href="https://github.com/Heliobond/frontend/pull/776" target="_blank" rel="noopener noreferrer" class="inline-ext tabular">Heliobond/frontend#776 <span aria-hidden="true">↗</span></a></td>
-              <td data-i18n="pr_1_issue">CSP nonce regex rejected valid Base64 tokens and failed accessibility audit</td>
-              <td data-i18n="pr_1_fix">Updated regex for full Base64 characters (+, /, =) and isolated lockfile changes</td>
+              <td>CSP nonce regex rejected valid Base64 tokens and failed accessibility audit</td>
+              <td>Updated regex for full Base64 characters (+, /, =) and isolated lockfile changes</td>
             </tr>
             <tr>
               <td><a href="https://github.com/Heliobond/frontend/pull/766" target="_blank" rel="noopener noreferrer" class="inline-ext tabular">Heliobond/frontend#766 <span aria-hidden="true">↗</span></a></td>
-              <td data-i18n="pr_2_issue">Hard-coded allowHttp: false broke local and plain-HTTP RPC endpoints</td>
-              <td data-i18n="pr_2_fix">Replaced static flag with allowHttpFor(RPC_URL) and dynamic network passphrases</td>
+              <td>Hard-coded allowHttp: false broke local and plain-HTTP RPC endpoints</td>
+              <td>Replaced static flag with allowHttpFor(RPC_URL) and dynamic network passphrases</td>
             </tr>
             <tr>
               <td><a href="https://github.com/Heliobond/frontend/pull/769" target="_blank" rel="noopener noreferrer" class="inline-ext tabular">Heliobond/frontend#769 <span aria-hidden="true">↗</span></a></td>
-              <td data-i18n="pr_3_issue">Port collisions across concurrent E2E production test runs</td>
-              <td data-i18n="pr_3_fix">Enforced dynamic port allocation and disabled reuseExistingServer in Playwright</td>
+              <td>Port collisions across concurrent E2E production test runs</td>
+              <td>Enforced dynamic port allocation and disabled reuseExistingServer in Playwright</td>
             </tr>
             <tr>
               <td><a href="https://github.com/Heliobond/frontend/pull/768" target="_blank" rel="noopener noreferrer" class="inline-ext tabular">Heliobond/frontend#768 <span aria-hidden="true">↗</span></a></td>
-              <td data-i18n="pr_4_issue">Mobile Cumulative Layout Shift (CLS) in hero visual</td>
-              <td data-i18n="pr_4_fix">Rendered static SVG in SSR and reserved explicit CSS container dimensions</td>
+              <td>Mobile Cumulative Layout Shift (CLS) in hero visual</td>
+              <td>Rendered static SVG in SSR and reserved explicit CSS container dimensions</td>
             </tr>
             <tr>
               <td><a href="https://github.com/Heliobond/frontend/pull/779" target="_blank" rel="noopener noreferrer" class="inline-ext tabular">Heliobond/frontend#779 <span aria-hidden="true">↗</span></a></td>
-              <td data-i18n="pr_5_issue">Divergent Soroban contract ABI call assertions in test suite</td>
-              <td data-i18n="pr_5_fix">Pinned contract-spec fixtures and validated every Contract.call against ABI</td>
+              <td>Divergent Soroban contract ABI call assertions in test suite</td>
+              <td>Pinned contract-spec fixtures and validated every Contract.call against ABI</td>
             </tr>
           </tbody>
         </table>
@@ -372,13 +367,13 @@
   <footer id="contact" class="site-footer">
     <div class="container footer-inner">
       <div class="footer-lead">
-        <h2 data-i18n="contact_title">Freelance &amp; Contract Inquiries</h2>
-        <p data-i18n="contact_desc">Available for remote freelance, contract, and technical advisory engagements worldwide — Hybrid RAG, LLM pipelines, and distributed backends.</p>
+        <h2>Freelance &amp; Contract Inquiries</h2>
+        <p>Available for remote freelance, contract, and technical advisory engagements worldwide — Hybrid RAG, LLM pipelines, and distributed backends.</p>
       </div>
 
       <div class="footer-actions">
         <a href="mailto:lmduy2612@gmail.com" class="btn-primary">lmduy2612@gmail.com</a>
-        <button type="button" id="copy-email" class="btn-secondary" data-email="lmduy2612@gmail.com" data-i18n="copy_email">Copy Email</button>
+        <button type="button" id="copy-email" class="btn-secondary" data-email="lmduy2612@gmail.com">Copy Email</button>
         <span id="copy-status" class="copy-status" aria-live="polite"></span>
       </div>
 
